@@ -9,7 +9,7 @@ ThisBuild / dynverSonatypeSnapshots := true
 
 scalaVersion := "2.13.18"
 
-crossScalaVersions := Seq("2.13.18", "3.3.4")
+crossScalaVersions := Seq("2.13.18", "3.3.9")
 
 libraryDependencies ++= Seq(
   "com.typesafe.play" %% "play-mailer" % version.value,
