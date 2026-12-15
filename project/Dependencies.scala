@@ -19,6 +19,6 @@ object Dependencies {
 
   val PlayVersion = sys.props.getOrElse(
     "play.version",
-    sys.env.getOrElse("PLAY_VERSION", "3.1.0-M10-e1f3c2a9-SNAPSHOT")
+    sys.env.getOrElse("PLAY_VERSION", "3.1.0-M10-8e58e0a9-SNAPSHOT")
   )
 }
