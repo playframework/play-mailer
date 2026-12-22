@@ -16,4 +16,5 @@ jobs:
   dependency-graph:
     uses: playframework/.github/.github/workflows/dependency-graph.yml@v4
     with:
+      publish-local: true
       working-directories: '[".", "./samples/compile-timeDI/", "./samples/runtimeDI/"]'
