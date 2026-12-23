@@ -27,7 +27,7 @@ scalacOptions ++= {
 
 libraryDependencies ++= Seq(
   "org.playframework" %% "play-mailer" % version.value,
-  "org.scalatestplus.play" %% "scalatestplus-play" % "8.0.0-M2+120-682807a1-SNAPSHOT" % Test
+  "org.scalatestplus.play" %% "scalatestplus-play" % "8.0.0-M2+125-09a63d78-SNAPSHOT" % Test
 )
 
 lazy val root = (project in file(".")).enablePlugins(PlayScala)
